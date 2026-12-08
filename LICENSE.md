@@ -1,6 +1,6 @@
 # Licença MIT
 
-Copyright (c) 2026 Time Trifarmas
+Copyright  (c) 2026 Time Trifarmas
 
 A permissão é concedida, gratuitamente, a qualquer pessoa que obtenha uma cópia
 deste software e dos arquivos de documentação associados (o "Software"), para
