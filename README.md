@@ -34,7 +34,7 @@
 Requires **Node.js 20+** and **PostgreSQL 14+**.
 
 ```bash
-git clone https://github.com/SEU-USUARIO/trifarmast.git
+git clone https://github.com/enzocavalcante-code/trifarmast.git
 cd trifarmast/backend
 npm install
 npm run dev                    # API at http://localhost:3000
